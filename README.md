@@ -64,7 +64,7 @@ README.md
 
 | Player | Color |
 |--------|-------|
-| Host (Player 1) | 🔵 Blue |
-| Player 2 | 🩷 Pink |
-| Player 3 | 🟢 Green |
-| Player 4 | 🟠 Orange |
+| Host (Player 1) | Blue |
+| Player 2 | Pink |
+| Player 3 | Green |
+| Player 4 | Orange |
