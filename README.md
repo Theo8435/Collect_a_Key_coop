@@ -8,14 +8,6 @@ A browser-based co-op platformer for 2–4 players. **No server required** — r
 
 Just open `index.html` in any modern browser, or deploy to GitHub Pages.
 
-## 🚀 Deploy to GitHub Pages (free, instant)
-
-1. Fork or upload this repo to GitHub
-2. Go to **Settings → Pages**
-3. Set source to **Deploy from branch → main → / (root)**
-4. Click **Save** — your game will be live at `https://yourusername.github.io/repo-name`
-5. Share that URL with friends!
-
 ## 👥 How to Play
 
 ### Starting a Session
